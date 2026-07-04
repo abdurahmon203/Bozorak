@@ -1,0 +1,492 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "required": "This field is required",
+    "invalid_email": "Invalid email address",
+    "password_mismatch": "Passwords do not match"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "logout": "Logout",
+    "seller_dashboard": "Seller Dashboard"
+  },
+  "home": {
+    "nav": {
+      "login": "Login",
+      "register": "Get Started"
+    },
+    "hero": {
+      "title": "Your Marketplace, Your Success",
+      "subtitle": "Bozorak connects Tajikistan's best sellers with millions of buyers. Create your store today and start selling.",
+      "start_selling": "Start Selling",
+      "start_buying": "Start Buying"
+    },
+    "intro": {
+      "title": "Welcome to Bozorak",
+      "subtitle": "The modern marketplace designed for Tajikistan's businesses and shoppers",
+      "sellers_title": "For Sellers",
+      "sellers_desc": "Create your professional online store, reach more customers, and grow your business with our powerful tools.",
+      "buyers_title": "For Buyers",
+      "buyers_desc": "Discover amazing products from local sellers, compare prices, and shop with confidence."
+    },
+    "categories": {
+      "title": "Popular Categories",
+      "view_all": "View All Categories",
+      "subcategories": "subcategories",
+      "electronics": "Electronics",
+      "fashion": "Fashion",
+      "health": "Health & Beauty",
+      "home": "Home & Garden",
+      "sports": "Sports",
+      "food": "Food & Grocery"
+    },
+    "stores": {
+      "title": "Featured Stores",
+      "subtitle": "Top-rated stores on Bozorak",
+      "view_all": "View All Stores",
+      "featured": "Featured",
+      "followers": "followers",
+      "no_description": "No description available",
+      "store_name": "Store",
+      "category": "Category"
+    },
+    "why": {
+      "title": "Why Choose Bozorak",
+      "subtitle": "Built for Tajikistan, trusted by thousands",
+      "secure": "Secure Payments",
+      "secure_desc": "Safe and secure transactions with buyer protection",
+      "grow": "Grow Your Business",
+      "grow_desc": "Tools and analytics to help you succeed",
+      "community": "Trusted Community",
+      "community_desc": "Join thousands of verified sellers and buyers",
+      "fast": "Fast Delivery",
+      "fast_desc": "Quick and reliable delivery across Tajikistan"
+    },
+    "stats": {
+      "title": "Our Impact",
+      "sellers": "Sellers",
+      "products": "Products",
+      "customers": "Customers",
+      "satisfaction": "Satisfaction"
+    },
+    "cta": {
+      "title": "Ready to Start Selling?",
+      "subtitle": "Join thousands of sellers already growing their business on Bozorak",
+      "button": "Create Your Store"
+    },
+    "footer": {
+      "tagline": "Tajikistan's #1 Marketplace",
+      "company": "Company",
+      "about": "About Us",
+      "careers": "Careers",
+      "press": "Press",
+      "support": "Support",
+      "contact": "Contact",
+      "help": "Help Center",
+      "faq": "FAQ",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "copyright": "© 2024 Bozorak. All rights reserved."
+    }
+  },
+  "about": {
+    "nav": {
+      "login": "Login",
+      "register": "Get Started"
+    },
+    "hero": {
+      "title": "About Bozorak",
+      "subtitle": "Building the future of e-commerce in Tajikistan"
+    },
+    "mission": {
+      "title": "Our Mission",
+      "desc": "To empower local businesses and entrepreneurs in Tajikistan by providing them with a modern, accessible, and powerful platform to reach customers and grow their businesses."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "desc": "To become Tajikistan's leading marketplace, connecting millions of buyers and sellers, and driving economic growth through technology and innovation."
+    },
+    "what": {
+      "title": "What is Bozorak?",
+      "desc": "Bozorak is a modern online marketplace platform designed specifically for Tajikistan. Inspired by global platforms like Shopify, Etsy, and Amazon, we've built a solution that addresses the unique needs of local businesses, small shops, entrepreneurs, and individual sellers. Our platform enables sellers to create professional online stores, publish products, and reach more customers, while buyers can browse stores, discover products, follow stores, save items to wishlists, communicate with sellers, and make secure purchases."
+    },
+    "sellers": {
+      "title": "How Bozorak Helps Sellers",
+      "easy": "Easy Setup",
+      "easy_desc": "Create your professional online store in minutes with our intuitive tools",
+      "reach": "Reach More Customers",
+      "reach_desc": "Connect with buyers across Tajikistan and expand your market",
+      "grow": "Grow Your Business",
+      "grow_desc": "Use analytics and insights to make data-driven decisions"
+    },
+    "buyers": {
+      "title": "How Bozorak Helps Buyers",
+      "variety": "Wide Variety",
+      "variety_desc": "Discover products from thousands of local sellers in one place",
+      "trust": "Trusted Platform",
+      "trust_desc": "Shop with confidence knowing sellers are verified and protected",
+      "support": "Local Support",
+      "support_desc": "Get help in your language from our dedicated support team"
+    },
+    "future": {
+      "title": "Future Goals",
+      "desc": "We're committed to continuously improving and expanding our platform",
+      "goal1": "Expand to serve all regions of Tajikistan",
+      "goal2": "Integrate mobile payments and digital wallets",
+      "goal3": "Launch seller education and training programs",
+      "goal4": "Build partnerships with local businesses and organizations"
+    },
+    "team": {
+      "title": "Our Team",
+      "member1": "Team Member",
+      "role1": "CEO",
+      "member2": "Team Member",
+      "role2": "CTO",
+      "member3": "Team Member",
+      "role3": "COO",
+      "member4": "Team Member",
+      "role4": "CMO"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "Is Bozorak free to use?",
+      "a1": "Yes, creating a store and listing products is free. We only charge a small commission on successful sales.",
+      "q2": "How do I get paid?",
+      "a2": "Sellers receive payments directly to their bank accounts or mobile wallets. We support multiple payment methods.",
+      "q3": "Can I sell internationally?",
+      "a3": "Currently, Bozorak focuses on the Tajikistan market. We plan to expand internationally in the future.",
+      "q4": "How does buyer protection work?",
+      "a4": "We hold payments in escrow until buyers confirm they're satisfied with their purchase. If there's an issue, we help resolve disputes."
+    },
+    "footer": {
+      "copyright": "© 2024 Bozorak. All rights reserved.",
+      "contact": "Contact Us",
+      "home": "Home"
+    }
+  },
+  "contact": {
+    "nav": {
+      "login": "Login",
+      "register": "Get Started"
+    },
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "We'd love to hear from you. Get in touch with our team."
+    },
+    "form": {
+      "title": "Send us a message",
+      "name": "Your Name",
+      "name_placeholder": "John Doe",
+      "email": "Email Address",
+      "email_placeholder": "john@example.com",
+      "subject": "Subject",
+      "subject_placeholder": "How can we help?",
+      "message": "Message",
+      "message_placeholder": "Tell us more about your inquiry...",
+      "submit": "Send Message"
+    },
+    "contact_info": {
+      "phone_title": "Phone",
+      "phone": "+998 90 123 4567",
+      "email_title": "Email",
+      "email": "support@bozorak.tj",
+      "address_title": "Address",
+      "address": "Dushanbe, Tajikistan"
+    },
+    "social": {
+      "title": "Follow Us"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "How quickly do you respond to inquiries?",
+      "a1": "We typically respond within 24 hours during business days. For urgent matters, please call our phone support.",
+      "q2": "Do you offer support in Russian and Tajik?",
+      "a2": "Yes, our support team is fluent in English, Russian, and Tajik. You can communicate in your preferred language.",
+      "q3": "Can I visit your office?",
+      "a3": "Yes, our office is located in Dushanbe. Please contact us in advance to schedule a visit."
+    },
+    "support": {
+      "title": "24/7 Support",
+      "desc": "Our dedicated support team is here to help you succeed",
+      "fast": "Fast Response",
+      "fast_desc": "Get answers within hours",
+      "available": "Always Available",
+      "available_desc": "Support when you need it",
+      "expert": "Expert Help",
+      "expert_desc": "Knowledgeable support team"
+    },
+    "footer": {
+      "copyright": "© 2024 Bozorak. All rights reserved.",
+      "about": "About Us",
+      "home": "Home"
+    }
+  },
+  "auth": {
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join Bozorak marketplace today",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "age": "Age",
+      "age_error": "You must be at least 18 years old",
+      "phone_number": "Phone Number",
+      "email": "Email",
+      "password": "Password",
+      "confirm_password": "Confirm Password",
+      "role": "I want to",
+      "role_buyer": "Buy",
+      "role_seller": "Sell",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "already_have_account": "Already have an account?",
+      "login_link": "Login",
+      "success": "Registration successful. Please verify your email.",
+      "error": "Registration failed",
+      "password_strength": {
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      }
+    },
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account",
+      "email_or_phone": "Email Address",
+      "password": "Password",
+      "remember_me": "Remember me",
+      "forgot_password": "Forgot password?",
+      "submit": "Sign In",
+      "submitting": "Signing in...",
+      "success": "Login successful",
+      "error": "Login failed",
+      "no_account": "Don't have an account?",
+      "register_link": "Register"
+    },
+    "verify_email": {
+      "title": "Verify Email",
+      "subtitle": "Enter the 6-digit code sent to your email",
+      "code": "Verification Code",
+      "resend_code": "Resend Code",
+      "resend_in": "Resend in {seconds}s",
+      "submit": "Verify",
+      "success": "Email verified successfully",
+      "error": "Invalid verification code",
+      "invalid_code": "Please enter a valid 6-digit code",
+      "redirecting": "Redirecting to login...",
+      "code_resent": "Verification code resent to your email"
+    },
+    "forgot_password": {
+      "title": "Forgot Password",
+      "subtitle": "Enter your email to receive a reset code",
+      "email": "Email",
+      "submit": "Send Reset Code",
+      "submitting": "Sending...",
+      "success": "Reset code sent to your email",
+      "error": "Failed to send reset code",
+      "back_to_login": "Back to Login"
+    },
+    "reset_password": {
+      "title": "Reset Password",
+      "subtitle": "Enter your new password",
+      "email": "Email",
+      "reset_code": "Reset Code",
+      "new_password": "New Password",
+      "confirm_password": "Confirm Password",
+      "submit": "Reset Password",
+      "submitting": "Resetting...",
+      "success": "Password reset successfully",
+      "error": "Password reset failed",
+      "back_to_login": "Back to Login"
+    },
+    "profile": {
+      "title": "My Profile",
+      "subtitle": "Manage your account settings",
+      "avatar": "Avatar",
+      "upload_avatar": "Upload Avatar",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "email": "Email",
+      "phone_number": "Phone Number",
+      "age": "Age",
+      "role": "Role",
+      "role_buyer": "Buyer",
+      "role_seller": "Seller",
+      "buyer_profile": "Buyer Profile",
+      "seller_profile": "Seller Profile",
+      "address": "Address",
+      "city": "City",
+      "country": "Country",
+      "bio": "Bio",
+      "store_name": "Store Name",
+      "website": "Website",
+      "save_changes": "Save Changes",
+      "edit_profile": "Edit Profile",
+      "cancel": "Cancel",
+      "logout": "Logout",
+      "settings": "Settings",
+      "loading": "Loading profile...",
+      "success": "Profile updated successfully",
+      "error_load": "Failed to load profile",
+      "error_update": "Failed to update profile",
+      "error_logout": "Failed to logout",
+      "theme": "Theme",
+      "language": "Language",
+      "theme_light": "Light",
+      "theme_dark": "Dark",
+      "theme_system": "System"
+    }
+  },
+  "seller": {
+    "dashboard": {
+      "title": "Seller Dashboard",
+      "subtitle": "Manage your stores and track performance",
+      "total_stores": "Total Stores",
+      "total_followers": "Total Followers",
+      "featured_stores": "Featured Stores",
+      "avg_followers": "Avg. Followers",
+      "quick_actions": "Quick Actions",
+      "my_stores": "My Stores",
+      "my_stores_desc": "View and manage all your stores",
+      "create_new": "Create Store",
+      "create_new_desc": "Set up a new online store",
+      "create_store": "Create Store",
+      "analytics": "Analytics",
+      "coming_soon": "Coming soon",
+      "stores_by_plan": "Stores by Plan",
+      "top_stores": "Top Stores",
+      "overview": "Overview",
+      "recent_stores": "Recent Stores",
+      "view_all": "View All",
+      "no_stores_title": "No Stores Yet",
+      "no_stores_desc": "Create your first store and start selling on Bozorak",
+      "create_first_store": "Create Your First Store",
+      "no_description": "No description"
+    },
+    "my_stores": {
+      "title": "My Stores",
+      "subtitle": "Manage all your stores in one place",
+      "create_store": "Create Store",
+      "featured": "Featured",
+      "followers": "followers",
+      "no_description": "No description available",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "empty_title": "No Stores Yet",
+      "empty_desc": "Create your first store and start selling on Bozorak",
+      "create_first": "Create Your First Store",
+      "confirm_delete": "Are you sure you want to delete this store? This action cannot be undone.",
+      "deleted": "Store deleted successfully",
+      "delete_error": "Failed to delete store",
+      "load_error": "Failed to load stores"
+    },
+    "store_details": {
+      "title": "Store Details",
+      "edit_store": "Edit Store",
+      "no_description": "No description available for this store",
+      "products": "Products",
+      "no_products_title": "No Products Yet",
+      "no_products_desc": "Products will appear here once you add them",
+      "reviews": "Reviews",
+      "total_reviews": "reviews",
+      "no_reviews": "No Reviews Yet",
+      "no_reviews_desc": "Reviews from customers will appear here",
+      "store_stats": "Store Statistics",
+      "plan": "Plan",
+      "free": "Free",
+      "actions": "Actions",
+      "view_followers": "View Followers",
+      "created": "Created",
+      "featured": "Featured",
+      "load_error": "Failed to load store details"
+    },
+    "create_store": {
+      "title": "Create Store",
+      "subtitle": "Set up your new online store",
+      "name": "Store Name",
+      "name_placeholder": "Enter your store name",
+      "description": "Description",
+      "description_placeholder": "Tell customers what your store is about...",
+      "logo": "Store Logo",
+      "logo_desc": "Upload a logo for your store (recommended: 200x200px)",
+      "logo_upload": "Click to upload logo",
+      "logo_recommend": "PNG, JPG up to 2MB",
+      "banner": "Store Banner",
+      "banner_desc": "Upload a banner image for your store (recommended: 1200x400px)",
+      "banner_upload": "Click to upload banner",
+      "banner_recommend": "PNG, JPG up to 5MB",
+      "submit": "Create Store",
+      "success": "Store created successfully",
+      "error": "Failed to create store"
+    },
+    "edit_store": {
+      "title": "Edit Store",
+      "subtitle": "Update your store information",
+      "name": "Store Name",
+      "name_placeholder": "Enter your store name",
+      "description": "Description",
+      "description_placeholder": "Tell customers what your store is about...",
+      "logo": "Store Logo",
+      "logo_desc": "Update your store logo",
+      "logo_upload": "Click to change logo",
+      "logo_recommend": "PNG, JPG up to 2MB",
+      "banner": "Store Banner",
+      "banner_desc": "Update your store banner",
+      "banner_upload": "Click to change banner",
+      "submit": "Save Changes",
+      "success": "Store updated successfully",
+      "error": "Failed to update store",
+      "load_error": "Failed to load store data"
+    }
+  },
+  "stores_page": {
+    "title": "All Stores",
+    "subtitle": "Discover amazing stores on Bozorak",
+    "search_placeholder": "Search stores...",
+    "featured": "Featured",
+    "followers": "followers",
+    "no_description": "No description available",
+    "no_stores": "No Stores Found",
+    "no_stores_desc": "No stores available at the moment"
+  },
+  "store_page": {
+    "followers": "followers",
+    "products": "Products",
+    "reviews": "Reviews",
+    "no_description": "No description available for this store",
+    "follow": "Follow",
+    "unfollow": "Unfollow",
+    "follow_error": "Failed to follow/unfollow store",
+    "tab_products": "Products",
+    "tab_reviews": "Reviews",
+    "no_products": "No Products Yet",
+    "no_products_desc": "This store hasn't added any products yet",
+    "inactive": "Inactive",
+    "write_review": "Write a Review",
+    "rating": "Rating",
+    "comment": "Comment",
+    "comment_placeholder": "Share your experience with this store...",
+    "submit_review": "Submit Review",
+    "review_submitted": "Review submitted successfully",
+    "review_error": "Failed to submit review",
+    "no_reviews": "No Reviews Yet",
+    "no_reviews_desc": "Be the first to review this store",
+    "load_error": "Failed to load store"
+  }
+}
